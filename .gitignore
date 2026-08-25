@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+users.json
+audit_log.txt
+hashes.json
+.vscode/
